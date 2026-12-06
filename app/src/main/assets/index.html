@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f5f6f2">
+    <title>Sudoku</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <button class="icon-button back-button" id="back-button" aria-label="Back to levels" hidden>←</button>
+        <div class="brand-mark" aria-hidden="true">9</div>
+        <div class="brand-name">sudoku<span>.</span></div>
+        <div class="topbar-spacer"></div>
+        <button class="icon-button" id="new-game" aria-label="Start a new game" hidden>↻</button>
+      </header>
+
+      <section id="home-screen" class="screen">
+        <div class="hero">
+          <div class="eyebrow">A MOMENT OF CLARITY</div>
+          <h1>Find your<br><span>flow.</span></h1>
+          <p>A little logic goes a long way. Pick a level and make today a little sharper.</p>
+        </div>
+        <div class="level-heading">
+          <div>
+            <h2>Choose your level</h2>
+            <p>There's a puzzle for every pace.</p>
+          </div>
+          <span class="level-count">06 LEVELS</span>
+        </div>
+        <div class="levels" id="levels"></div>
+        <footer class="home-footer">Take your time. Every puzzle has one solution.</footer>
+      </section>
+
+      <section id="game-screen" class="screen" hidden>
+        <div class="game-heading">
+          <div>
+            <div class="eyebrow">YOUR PUZZLE</div>
+            <h1 id="game-level">Easy</h1>
+          </div>
+          <div class="timer-wrap">
+            <span class="timer-label">TIME</span>
+            <span class="timer" id="timer">00:00</span>
+          </div>
+        </div>
+        <div class="board-wrap">
+          <div class="board" id="board" role="grid" aria-label="Sudoku puzzle"></div>
+        </div>
+        <p id="message" class="message" aria-live="polite"></p>
+        <div class="tools">
+          <button class="tool-button" id="erase" aria-label="Erase selected cell"><span>⌫</span>Erase</button>
+          <button class="tool-button" id="notes" aria-pressed="false"><span>✎</span>Notes</button>
+          <button class="tool-button" id="hint"><span>✦</span>Hint</button>
+        </div>
+        <div class="number-pad" id="number-pad" aria-label="Number pad"></div>
+        <p class="game-tip">Every puzzle has exactly one solution</p>
+      </section>
+    </main>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
